@@ -47,6 +47,8 @@ public class test1 {
 	
 	}
 	driver.switchTo().window(parent);
+	driver.switchTo().window(parent);
+	System.out.println("Rdha");
 	}
 
 }
